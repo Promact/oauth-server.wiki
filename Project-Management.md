@@ -12,4 +12,4 @@ A Project can only be created by a user if they have admin role in OAuth system.
 - Team Leader: Team Leader Name
 - Team Member: Team Members Name
 
-The administrator can update any Project and change any of the properties.
+The administrator can update any project and change any of the properties.
