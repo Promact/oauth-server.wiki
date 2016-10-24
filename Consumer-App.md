@@ -37,8 +37,9 @@ The administrator can update any app and change any of the properties except Nam
 |      |                   | 4) To verify whether the message is been displayed or not                          | It should allow the user to see a message when we click on update button.                        |
 
 ## Mockups
-
-
+![](http://promact.blob.core.windows.net/wiki/WireFrame/ConsumerApp/AddNewConsumerApp.png)
+![](http://promact.blob.core.windows.net/wiki/WireFrame/ConsumerApp/EditConsumerApp.png)
+![](http://promact.blob.core.windows.net/wiki/WireFrame/ConsumerApp/ListOfConsumerApps.png)
 ## Final design
 
 Add final design here
