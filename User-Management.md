@@ -23,9 +23,9 @@ A user whose role is not admin can only view his details and change password.
 
 A user can change his password by providing the following details :
 
--Old Password : Current password of the user (Required)
--New Password : Password that the user wants to change to (Required)
--Confirm password : Re-enter new password (Required)
+- Old Password : Current password of the user (Required)
+- New Password : Password that the user wants to change to (Required)
+- Confirm password : Re-enter new password (Required)
 
 ## Test Cases
 
@@ -70,10 +70,9 @@ A user can change his password by providing the following details :
 |      |              | 4) To verify whether the message is been displayed or not                                                   | It should allow user to see a message when we click on Re-Send Mail button.  
 
 ## Mockups
-![](http://promact.blob.core.windows.net/wiki/WireFrame/User/UserList.png)
 ![](http://promact.blob.core.windows.net/wiki/WireFrame/User/AddUser.png)
 ![](http://promact.blob.core.windows.net/wiki/WireFrame/User/EditUser.png)
 ![](http://promact.blob.core.windows.net/wiki/WireFrame/User/UserDetails.png)
-
+![](http://promact.blob.core.windows.net/wiki/WireFrame/User/UserList.png)
 
 ## Final design                                    
