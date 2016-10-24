@@ -57,4 +57,12 @@ The administrator can update any user and change First Name,Last Name,Slack User
 |      |              | 1) To verify click on Re-Send Mail button                                                                   | It should allow user to click on Re-Send Mail button.                                                            |
 |      |              | 2) To verify whether the mail has been received in the mailbox or not                                       | It should allow user to receive a mail in the mailbox when the Re-Send Mail button is been clicked.              |
 |      |              | 3) To verify if Password is valid or not for the respective user                                            | It should allow to enter the password which is been received in the mail.                                        |
-|      |              | 4) To verify whether the message is been displayed or not                                                   | It should allow user to see a message when we click on Re-Send Mail button.                                      |
+|      |              | 4) To verify whether the message is been displayed or not                                                   | It should allow user to see a message when we click on Re-Send Mail button.  
+
+## Mockups
+![](http://promact.blob.core.windows.net/wiki/WireFrame/User/AddUser.png)
+![](http://promact.blob.core.windows.net/wiki/WireFrame/User/EditUser.png)
+![](http://promact.blob.core.windows.net/wiki/WireFrame/User/UserDetails.png)
+![](http://promact.blob.core.windows.net/wiki/WireFrame/User/UserList.png)
+
+## Final design                                    |
