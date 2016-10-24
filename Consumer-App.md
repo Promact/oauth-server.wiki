@@ -38,9 +38,7 @@ The administrator can update any app and change any of the properties except Nam
 
 ## Mockups
 
-Add mockups in PNG format
-
-
+![](file:///C:/Users/ankit/Desktop/Consumer%20App/AddNewConsumerApp.png)
 
 ## Final design
 
