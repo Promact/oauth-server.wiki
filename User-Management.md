@@ -65,4 +65,4 @@ The administrator can update any user and change First Name,Last Name,Slack User
 ![](http://promact.blob.core.windows.net/wiki/WireFrame/User/UserDetails.png)
 ![](http://promact.blob.core.windows.net/wiki/WireFrame/User/UserList.png)
 
-## Final design                                    |
+## Final design                                    
