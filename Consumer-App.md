@@ -40,6 +40,8 @@ The administrator can update any app and change any of the properties except Nam
 
 Add mockups in PNG format
 
+![](http://www.techicy.com/wp-content/uploads/2015/01/Indian-Flag-Wallpapers-HD-Images-Free-Download.jpg)
+
 ## Final design
 
 Add final design here
