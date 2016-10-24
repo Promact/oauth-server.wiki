@@ -1,6 +1,6 @@
 ## Overview
 
-Administrator can add ongoing projects to the system. He can assign team members and team leader of the project.  Administrator can view project and edit project. Users whose role is employee can see only his project.
+Administrator can add ongoing projects to the system. He can assign team members and team leader of the project.  Administrator can view project and edit project. Users whose role is employee can see only his/her project.
 
 ## Functional Requirement
 
