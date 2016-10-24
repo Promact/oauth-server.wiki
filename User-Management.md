@@ -70,9 +70,10 @@ A user can change his password by providing the following details :
 |      |              | 4) To verify whether the message is been displayed or not                                                   | It should allow user to see a message when we click on Re-Send Mail button.  
 
 ## Mockups
+![](http://promact.blob.core.windows.net/wiki/WireFrame/User/UserList.png)
 ![](http://promact.blob.core.windows.net/wiki/WireFrame/User/AddUser.png)
 ![](http://promact.blob.core.windows.net/wiki/WireFrame/User/EditUser.png)
 ![](http://promact.blob.core.windows.net/wiki/WireFrame/User/UserDetails.png)
-![](http://promact.blob.core.windows.net/wiki/WireFrame/User/UserList.png)
+
 
 ## Final design                                    
