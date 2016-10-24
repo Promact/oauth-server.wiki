@@ -7,7 +7,7 @@ Administrator can add ongoing projects to the system. He can assign team members
 A Project can only be created by a user if they have admin role in OAuth system. He can add multiple projects. User can create a new project with following details.
 
 - Project Name: Name of project (It needs to be unique and required)
-- Project Slack Channel Name: Name of Slack Channel (It needs to be unique and required)
+- Slack Channel Name: Name of Slack Channel (It needs to be unique and required)
 - Is Active: Project is active or not.
 - Team Leader: Team Leader Name
 - Team Member: Team Members Name
