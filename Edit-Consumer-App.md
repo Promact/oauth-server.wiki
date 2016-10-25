@@ -1,0 +1,7 @@
+| Action                                                                             | Expected Result                                                                              |
+|------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|
+|                                                                                    |                                                                                              |
+| 1) To verify Edit Consumer App click on the added consumer app                     | It should allow the user to click on added project for edit.                                 |
+| 2) To verify user can edit the various details Name, Description and Call Back URL | It should allow user to edit various fields such as Name, Description and Call Back URL.     |
+| 3) To verify whether the update information is updated or not                      | It should allow the user to click on update button and user can see the updated information. |
+| 4) To verify whether the message is been displayed or not                          | It should allow user to see a message when we click on update button.                        |
