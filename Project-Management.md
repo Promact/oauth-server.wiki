@@ -12,8 +12,9 @@ A Project can only be created by a user if they have admin role in OAuth system.
 - Team Leader: Team Leader's Name. (not required)
 - Team Members: Team Members' Name. (not required) 
 
-Users whose role is employee cannot add projects but view his/her project.
+When administrator adds project then by default project is in  inactive mode. If project is active then administrator should  mark it as active. Administrator can add/update the project without assigning team members and team leader.
 Once the administrator has added the project then he can’t delete the project but can update the project.
+Users whose role is employee cannot add projects but view his/her project.
 
 ## Test Cases
 
