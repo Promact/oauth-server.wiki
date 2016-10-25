@@ -15,6 +15,7 @@ The administrator can update any app and change any of the properties except Nam
 ## Test Cases
 
 * [[Add Consumer App]]
+* [[Edit Consumer App]]
 
 
 ## Mockups
