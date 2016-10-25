@@ -10,7 +10,7 @@ A Project can only be created by a user if they have admin role in OAuth system.
 - Slack Channel Name: Name of Slack Channel (It is required and needs to be unique)
 - Is Active: Project is active or not.
 - Team Leader: Team Leader's Name
-- Team Member: Team Members' Name
+- Team Members: Team Members' Name
 
 The administrator can update any project and change any of the properties.
 
